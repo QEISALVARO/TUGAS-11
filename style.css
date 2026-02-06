@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background:  #ffffff;
+    padding: 50px 120px;
+}
+
+.navbar {
+    margin-bottom: 100px;
+}
+
+.navbar svg {
+    vertical-align: middle;
+}
+
+.navbar div {
+    display: inline-block;
+    margin-right: 45px;
+    font-size: 15px;
+    color: #4F5665;
+    vertical-align: middle;   
+}
+
+.about {
+    margin-left: 90px;
+}
+
+.signin {
+    margin-left: 220px;
+    color: #0B132A;
+    font-weight: 600;
+}
+
+.signup {
+    padding: 10px 28px;
+    border: 1px solid #F53838;
+    border-radius: 25px;
+    color: #F53838;
+}
+
+.parent2 {
+    margin-top: 20px;
+}
+
+.child1 {
+    width: 48%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.child h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    color: #0B132A;
+    margin-bottom: 25px;
+}
+
+.child1 span {
+    font-weight: bold;
+}
+
+.child1 p {
+    font-size: 16px;
+    color: #4F5665;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.child1 button {
+    padding: 15px 40px;
+    background: #F53838;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+.child2 {
+    width: 48%;
+    display: inline-block;
+    text-align: right;
+}
+
+.child2 img {
+    width: 620px;
+}
+
+.parent3 {
+    margin-top: 130px;
+    text-align: center;
+}
+
+
+.stats {
+  max-width: 1100px;
+  margin: 100px auto;
+  padding: 0 20px;
+}
+
+
+.stat-box {
+  background: #fff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+
+.icon {
+  width: 55px;
+  height: 55px;
+  background: #fdecec;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.text h3 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.text p {
+  font-size: 14px;
+  color: #777;
+}
+
+.garis {
+  width: 1px;
+  height: 45px;
+  background: #ddd;
+}
